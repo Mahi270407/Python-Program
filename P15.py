@@ -1,0 +1,15 @@
+#(15) Count Characters, Words, Lines 
+
+
+with open("test.txt", "r") as file: 
+    text = file.read() 
+chars = len(text) 
+words = len(text.split()) 
+lines = len(text.splitlines()) 
+print("Characters:", chars) 
+print("Words:", words) 
+print("Lines:", lines) 
+
+#Characters: 15
+#Words: 2
+#Lines: 1
